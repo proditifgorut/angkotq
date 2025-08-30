@@ -1,0 +1,34 @@
+{
+    "expo": {
+      "name": "ANGKUTQ",
+      "slug": "angkutq",
+      "version": "1.0.0",
+      "orientation": "portrait",
+      "scheme": "myapp",
+      "userInterfaceStyle": "automatic",
+      "newArchEnabled": false,
+      "ios": {
+        "supportsTablet": true,
+        "bundleIdentifier": "com.angkutq.mobile",
+        "config": {
+          "googleMapsApiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+        }
+      },
+      "android": {
+        "package": "com.angkutq.mobile",
+        "config": {
+          "googleMaps": {
+            "apiKey": "YOUR_GOOGLE_MAPS_API_KEY"
+          }
+        }
+      },
+      "web": {
+        "bundler": "metro",
+        "output": "single"
+      },
+      "plugins": ["expo-router"],
+      "experiments": {
+        "typedRoutes": true
+      }
+    }
+  }
